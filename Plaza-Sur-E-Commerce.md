@@ -1,4 +1,3 @@
-# Plaza Sur-E-Commerce
 ## E-catálogo y gestión promocional
 
  - Árbol de navegación personalizable.
